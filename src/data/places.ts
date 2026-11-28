@@ -19,24 +19,68 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-11-28T01:28:22.259Z"
+  "updatedAt": "2026-11-28T15:33:30.169Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
   {
-    "id": "5118901231431506205",
-    "name": "Lao Wang Ji Beef Noodles",
-    "lat": 25.041666,
-    "lng": 121.510544,
-    "address": "No. 15號, Taoyuan St, Jianguo Village, Zhongzheng District, Taipei City, Taiwan 100",
-    "category": "food",
-    "kind": "noodles"
+    "id": "1023371861752295472",
+    "name": "秉森酒室 Bar Bingsen",
+    "lat": 23.480117,
+    "lng": 120.442718,
+    "address": "No. 528號, Linsen W Rd, Fanshe Village, West District, Chiayi City, Taiwan 600",
+    "category": "other"
+  },
+  {
+    "id": "17095946421309944949",
+    "name": "捷旅租車",
+    "lat": 22.791935,
+    "lng": 121.124801,
+    "note": "IDP rental - confirmed",
+    "address": "No. 269, Xinzhan Rd, Yanwan Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "stay",
+    "kind": "car"
+  },
+  {
+    "id": "15313742318805539158",
+    "name": "東海岸之戀機車出租 Dong Hai An Jhih Lian Scooter Rental",
+    "lat": 22.790724,
+    "lng": 121.125675,
+    "note": "IDP rental - confirmed",
+    "address": "No. 59號, Wenchang Rd, Yanwan Village, Taitung City, Taitung County, Taiwan 950010",
+    "category": "stay",
+    "kind": "scooter"
+  },
+  {
+    "id": "10192970421835130214",
+    "name": "Luye Two-storey Water Bridge",
+    "lat": 22.951493,
+    "lng": 121.162537,
+    "address": "955, Taiwan, Taitung County, Luye Township, 瑞隆村坪頂路",
+    "category": "other"
+  },
+  {
+    "id": "6050653753399703384",
+    "name": "DON DON DONKI | Ximen Store",
+    "lat": 25.044465,
+    "lng": 121.50663,
+    "address": "No. 56號, Section 2, Wuchang St, Wanshou Village, Wanhua District, Taipei City, Taiwan 108",
+    "category": "other"
+  },
+  {
+    "id": "11053522719999232427",
+    "name": "Apple Xinyi A13",
+    "lat": 25.036068,
+    "lng": 121.567932,
+    "address": "No. 13 號, Songshou Rd, 信義區 Xinyi District, Taipei City, Taiwan 11051",
+    "category": "other"
   },
   {
     "id": "3050142585044218419",
     "name": "Fuhong Beef Noodles",
     "lat": 25.047553,
     "lng": 121.507728,
+    "note": "self serve beef tallow",
     "address": "No. 67號, Luoyang St, Fuxing Village, Wanhua District, Taipei City, Taiwan 108",
     "category": "food",
     "kind": "noodles"
@@ -46,9 +90,18 @@ export const SAVED_PLACES: SyncedPlace[] = [
     "name": "Liu Shan Dong",
     "lat": 25.045715,
     "lng": 121.51376,
-    "note": "beef noodles",
+    "note": "clear broth beef noodles",
     "address": "No. 2號, Lane 14, Section 1, Kaifeng St, Liming Village, Zhongzheng District, Taipei City, Taiwan 100",
     "category": "other"
+  },
+  {
+    "id": "5118901231431506205",
+    "name": "Lao Wang Ji Beef Noodles",
+    "lat": 25.041666,
+    "lng": 121.510544,
+    "address": "No. 15號, Taoyuan St, Jianguo Village, Zhongzheng District, Taipei City, Taiwan 100",
+    "category": "food",
+    "kind": "noodles"
   },
   {
     "id": "4216115077127311000",
