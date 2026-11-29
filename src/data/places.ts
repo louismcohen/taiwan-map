@@ -19,10 +19,18 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-11-29T07:29:33.796Z"
+  "updatedAt": "2026-11-29T20:33:31.755Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "15979163009851021738",
+    "name": "希爾商旅-台北館HotelsHere,Taipei",
+    "lat": 25.052264,
+    "lng": 121.528449,
+    "address": "104, Taiwan, Taipei City, Zhongshan District, Zhongyuan Village, Section 2, Nanjing E Rd, 11號4樓",
+    "category": "food"
+  },
   {
     "id": "17845682176474450868",
     "name": "春風滿面 春捲冰淇淋",
@@ -229,28 +237,11 @@ export const SAVED_PLACES: SyncedPlace[] = [
     "category": "other"
   },
   {
-    "id": "15682763105049552198",
-    "name": "Bar Soft Cure",
-    "lat": 25.057556,
-    "lng": 121.524244,
-    "address": "104, Taiwan, Taipei City, Zhongshan District, Zhongshan Village, Lane 77, Section 2, Zhongshan N Rd, 25號1樓",
-    "category": "other"
-  },
-  {
     "id": "7472512240962236942",
     "name": "Rare Pleasure Record Bar",
     "lat": 25.049812,
     "lng": 121.526796,
     "address": "104, Taiwan, Taipei City, Zhongshan District, Zhengyi Village, Lane 107, Linsen N Rd, 54號B1",
-    "category": "other"
-  },
-  {
-    "id": "1368020383064311790",
-    "name": "Go Za Vi Toufa",
-    "lat": 25.056943,
-    "lng": 121.515108,
-    "note": "peanut tofu pudding 豆花",
-    "address": "No. 210號, Minsheng W Rd, Xingming Village, Datong District, Taipei City, Taiwan 103",
     "category": "other"
   },
   {
