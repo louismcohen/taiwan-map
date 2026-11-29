@@ -19,10 +19,111 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-11-28T15:33:30.169Z"
+  "updatedAt": "2026-11-29T07:29:33.796Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "17845682176474450868",
+    "name": "春風滿面 春捲冰淇淋",
+    "lat": 23.476339,
+    "lng": 120.449923,
+    "note": "peanut ice cream roll",
+    "address": "No. 45號, Wenhua Rd, Wenhua Village, West District, Chiayi City, Taiwan 600",
+    "category": "other"
+  },
+  {
+    "id": "8268096927050479462",
+    "name": "Tropic of Cancer",
+    "lat": 23.453366,
+    "lng": 120.416359,
+    "address": "No. 21-25號, Xialiao Village, Shuishang Township, Chiayi County, Taiwan 608",
+    "category": "other"
+  },
+  {
+    "id": "7287199620026121934",
+    "name": "Xiding Xiangshan Lookout",
+    "lat": 23.43146,
+    "lng": 120.663978,
+    "address": "隙 頂, Gongtian Village, Fanlu Township, Chiayi County, Taiwan 602",
+    "category": "nature"
+  },
+  {
+    "id": "7067860561690491433",
+    "name": "Xianglin Giant Tree",
+    "lat": 23.517351,
+    "lng": 120.80813,
+    "address": "Alishan Township, Chiayi County, Taiwan 605",
+    "category": "other"
+  },
+  {
+    "id": "2527062260485031223",
+    "name": "Sister Ponds",
+    "lat": 23.518933,
+    "lng": 120.814184,
+    "address": "Alishan Township, Chiayi County, Taiwan 605",
+    "category": "other"
+  },
+  {
+    "id": "2045663072121799529",
+    "name": "Sunset Trail",
+    "lat": 23.478773,
+    "lng": 120.700606,
+    "address": "604, Taiwan, Chiayi County, Zhuqi Township, 6-6",
+    "category": "nature",
+    "kind": "hiking"
+  },
+  {
+    "id": "2852406802620727145",
+    "name": "Mist Trail",
+    "lat": 23.473982,
+    "lng": 120.702691,
+    "address": "604, Taiwan, Chiayi County, Zhuqi Township, 16",
+    "category": "nature",
+    "kind": "hiking"
+  },
+  {
+    "id": "260945270006460081",
+    "name": "阿里山珠露 春韻茗茶 石棹茗茶 林芳製茶所",
+    "lat": 23.472717,
+    "lng": 120.701462,
+    "address": "60497, Taiwan, Chiayi County, Zhuqi Township, 中和村石棹19之16號",
+    "category": "nature"
+  },
+  {
+    "id": "10360926815952602344",
+    "name": "阿里山觀光茶園［御統茗園］Yu Tung Ming Yuan",
+    "lat": 23.467035,
+    "lng": 120.694758,
+    "address": "605, Taiwan, Chiayi County, Alishan Township, Leye Village, 115-15號",
+    "category": "nature"
+  },
+  {
+    "id": "12966233066892154344",
+    "name": "Longyinshan Trail",
+    "lat": 23.444614,
+    "lng": 120.672106,
+    "address": "602, Taiwan, Chiayi County, Fanlu Township, 602號",
+    "category": "nature",
+    "kind": "hiking"
+  },
+  {
+    "id": "5433489623023617099",
+    "name": "Longding Trail",
+    "lat": 23.441169,
+    "lng": 120.671235,
+    "address": "Fanlu Township, Chiayi County, Taiwan 602",
+    "category": "nature",
+    "kind": "hiking"
+  },
+  {
+    "id": "10497536504778918538",
+    "name": "Hinoki Village",
+    "lat": 23.485061,
+    "lng": 120.455154,
+    "address": "No. 3號, Lane 356, Gonghe Rd, Linsen Village, East District, Chiayi City, Taiwan 600",
+    "category": "other"
+  },
   {
     "id": "1023371861752295472",
     "name": "秉森酒室 Bar Bingsen",
