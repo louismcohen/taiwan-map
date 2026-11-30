@@ -19,10 +19,34 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-11-29T20:33:31.755Z"
+  "updatedAt": "2026-11-30T08:26:04.406Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "778348375554130693",
+    "name": "Shibao Wufeng Temple",
+    "lat": 23.47761,
+    "lng": 120.699587,
+    "address": "604, Taiwan, Chiayi County, Zhuqi Township, Zhonghe Village, 中和村石棹7之1號",
+    "category": "history"
+  },
+  {
+    "id": "7483514319527593586",
+    "name": "Railway Mountain Town Nostalgic Railway Bento Shop",
+    "lat": 23.504602,
+    "lng": 120.696503,
+    "address": "604, Taiwan, Chiayi County, Zhuqi Township, Zhonghe Village, 阿里山公路中和支線202號",
+    "category": "nature"
+  },
+  {
+    "id": "9369930183778828301",
+    "name": "Fenqihu Logging Track",
+    "lat": 23.506241,
+    "lng": 120.69602,
+    "address": "Zhonghe Village, Zhuqi Township, Chiayi County, Taiwan 604",
+    "category": "other"
+  },
   {
     "id": "15979163009851021738",
     "name": "希爾商旅-台北館HotelsHere,Taipei",
@@ -563,8 +587,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "14766748184550707192",
     "name": "液香扁食",
-    "lat": 23.974622,
-    "lng": 121.604108,
+    "lat": 23.974643,
+    "lng": 121.604141,
     "note": "pork wonton soup, local favorite",
     "category": "food"
   },
