@@ -19,10 +19,53 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-11-30T08:26:04.406Z"
+  "updatedAt": "2026-12-01T02:07:40.347Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "3083610356253578014",
+    "name": "Taitung Forest Park",
+    "lat": 22.768176,
+    "lng": 121.156259,
+    "address": "No. 300號, Huatai Rd, Zhonghua Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "nature",
+    "kind": "forest"
+  },
+  {
+    "id": "15571833745385473520",
+    "name": "台東滿溢租車",
+    "lat": 22.79418,
+    "lng": 121.125077,
+    "note": "one-way rental Taitung - Hualien, confirmed",
+    "category": "stay",
+    "kind": "car"
+  },
+  {
+    "id": "11287299975976241882",
+    "name": "Alishan Shouzhen Temple",
+    "lat": 23.517708,
+    "lng": 120.810737,
+    "address": "605, Taiwan, Chiayi County, Alishan Township, Xianglin Village, 香林村45號",
+    "category": "history"
+  },
+  {
+    "id": "13533837687656047706",
+    "name": "Shuishan Sacred Tree Trail",
+    "lat": 23.512776,
+    "lng": 120.812081,
+    "address": "Alishan Township, Chiayi County, Taiwan 605",
+    "category": "nature",
+    "kind": "hiking"
+  },
+  {
+    "id": "1656256004784031205",
+    "name": "Hudi",
+    "lat": 23.47895,
+    "lng": 120.7147,
+    "address": "Alishan Township, Chiayi County, Taiwan 605",
+    "category": "other"
+  },
   {
     "id": "778348375554130693",
     "name": "Shibao Wufeng Temple",
@@ -571,7 +614,7 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "4756955288636458664",
     "name": "中華公有零售市場",
-    "lat": 23.975462,
+    "lat": 23.975458,
     "lng": 121.603172,
     "note": "traditional market",
     "category": "shopping"
@@ -1058,15 +1101,6 @@ export const SAVED_PLACES: SyncedPlace[] = [
     "lat": 22.96851,
     "lng": 121.304328,
     "category": "other"
-  },
-  {
-    "id": "15571833745385473520",
-    "name": "台東滿溢租車",
-    "lat": 22.79418,
-    "lng": 121.125077,
-    "note": "one-way rental Taitung - Hualien",
-    "category": "stay",
-    "kind": "car"
   },
   {
     "id": "13051505578507260061",
