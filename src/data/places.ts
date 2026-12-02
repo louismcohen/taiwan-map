@@ -19,7 +19,7 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-01T02:07:40.347Z"
+  "updatedAt": "2026-12-02T02:35:06.527Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
@@ -622,8 +622,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "17533565803533316296",
     "name": "Yellow Truck",
-    "lat": 23.982412,
-    "lng": 121.605994,
+    "lat": 23.98243,
+    "lng": 121.60602,
     "note": "Deep-fried Egg Scallion Pancake Yellow Truck 炸蛋蔥油餅 黃車",
     "category": "other"
   },
