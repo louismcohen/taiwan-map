@@ -19,10 +19,131 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-02T02:35:06.527Z"
+  "updatedAt": "2026-12-03T07:25:16.969Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "12864544811265782389",
+    "name": "Jinyuen Laundry Pavilion",
+    "lat": 23.103243,
+    "lng": 121.220848,
+    "address": "Taiwan, 台東縣池上鄉",
+    "category": "other"
+  },
+  {
+    "id": "16966238759697599267",
+    "name": "Qingshui Cliff",
+    "lat": 24.205003,
+    "lng": 121.670944,
+    "address": "Suhua Hwy, Xiulin Township, Hualien County, Taiwan 972",
+    "category": "other"
+  },
+  {
+    "id": "7410805063662212869",
+    "name": "Hualien County Taiwan Indigenous Cultural Center",
+    "lat": 24.007984,
+    "lng": 121.62476,
+    "address": "No. 460, Beixing Rd, Minxin Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "7309780786822528157",
+    "name": "Donghe Old Street Steamed Buns",
+    "lat": 22.969955,
+    "lng": 121.304311,
+    "address": "959, Taiwan, Taitung County, Donghe Township, Donghe Village, 南東河路395號",
+    "category": "shopping"
+  },
+  {
+    "id": "5581968846615121251",
+    "name": "爭鮮迴轉壽司-台東萬家福店",
+    "lat": 22.755237,
+    "lng": 121.148872,
+    "address": "950, Taiwan, Taitung County, Taitung City, Wenhua Village, Zhengqi Rd, 300之1號B1",
+    "category": "other"
+  },
+  {
+    "id": "3399540986082209472",
+    "name": "Jinzun Recreation Area",
+    "lat": 22.945168,
+    "lng": 121.279907,
+    "address": "No. 11號, Qili Bridge, Longchang Village, Donghe Township, Taitung County, Taiwan 959",
+    "category": "other"
+  },
+  {
+    "id": "17817294762956124173",
+    "name": "江賢二藝術園區 Paul Chiang Art Center",
+    "lat": 22.956527,
+    "lng": 121.287352,
+    "address": "No. 132-2號, Donghe Township, Taitung County, Taiwan 959",
+    "category": "other"
+  },
+  {
+    "id": "13728061393131035365",
+    "name": "四維路陳家蔥油餅黑輪 豬血湯",
+    "lat": 22.757293,
+    "lng": 121.156399,
+    "address": "No. 485號, Section 1, Siwei Rd, Zhongzheng Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "food"
+  },
+  {
+    "id": "14745829215036095076",
+    "name": "古早味碗粿",
+    "lat": 22.758645,
+    "lng": 121.143797,
+    "address": "No. 105號, Chuanguang Rd, Minzu Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "other"
+  },
+  {
+    "id": "13733847459989855868",
+    "name": "粨發粨粽 阿粨專門店",
+    "lat": 22.7621,
+    "lng": 121.142671,
+    "address": "No. 359號, Gengsheng Rd, Xinsheng Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "other"
+  },
+  {
+    "id": "7751230711610936121",
+    "name": "Star tribe tea house",
+    "lat": 22.810762,
+    "lng": 121.150869,
+    "address": "No. 116-3號, Fuyuan Village, Beinan Township, Taitung County, Taiwan 954",
+    "category": "other"
+  },
+  {
+    "id": "17137175868203630126",
+    "name": "葉氏海鮮 Yeh‘s Fish",
+    "lat": 22.760324,
+    "lng": 121.156622,
+    "address": "No. 211號, Qiangguo St, Zhonghua Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "other"
+  },
+  {
+    "id": "835592615357128251",
+    "name": "阿咪米苔目（店休公告於臉書專頁）",
+    "lat": 22.755396,
+    "lng": 121.155282,
+    "address": "No. 78號, Fujian Rd, Zhongzheng Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "other"
+  },
+  {
+    "id": "10793479711555407640",
+    "name": "Chu Lu Ranch",
+    "lat": 22.865762,
+    "lng": 121.108419,
+    "address": "954, Taiwan, Taitung County, Beinan Township, Mingfeng Village, 牧場1號",
+    "category": "other"
+  },
+  {
+    "id": "1426704593999250100",
+    "name": "Coffee House",
+    "lat": 22.762408,
+    "lng": 121.144449,
+    "address": "No. 11號, Lane 234, Chuanguang Rd, Minsheng Village, Taitung City, Taitung County, Taiwan 950",
+    "category": "food",
+    "kind": "coffee"
+  },
   {
     "id": "3083610356253578014",
     "name": "Taitung Forest Park",
@@ -800,13 +921,6 @@ export const SAVED_PLACES: SyncedPlace[] = [
     "kind": "waterfall"
   },
   {
-    "id": "18330212538005891221",
-    "name": "Tropic of Cancer Marker Park",
-    "lat": 23.465731,
-    "lng": 121.357403,
-    "category": "nature"
-  },
-  {
     "id": "7673925169781691228",
     "name": "Ruisui",
     "lat": 23.497523,
@@ -883,8 +997,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "16663649875436227512",
     "name": "L'Atelier Lotus",
-    "lat": 25.031314,
-    "lng": 121.529889,
+    "lat": 25.031323,
+    "lng": 121.529886,
     "note": "Scallion nougat crackers. Long line, cash only, max 4 boxes per person",
     "category": "other"
   },
