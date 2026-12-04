@@ -19,10 +19,67 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-04T07:57:02.191Z"
+  "updatedAt": "2026-12-04T20:52:19.738Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "9994285205700307316",
+    "name": "ape' 阿配",
+    "lat": 25.037256,
+    "lng": 121.559355,
+    "address": "110, Taiwan, Taipei City, Xinyi District, 信義區 Section 4, Ren'ai Rd, 462號1 樓",
+    "category": "other"
+  },
+  {
+    "id": "14403403318281055983",
+    "name": "Fu Yuan Seafood",
+    "lat": 23.974241,
+    "lng": 121.600497,
+    "address": "No. 208號, Zhongfu Rd, Zhuli Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "685086503232147219",
+    "name": "夜底拾花 Flavor of the Night",
+    "lat": 23.972965,
+    "lng": 121.607036,
+    "address": "No. 370號, Fujian St, Zhuji Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "7422038915174468215",
+    "name": "KOHI宅",
+    "lat": 23.974556,
+    "lng": 121.607811,
+    "address": "No. 298號, Chenggong St, Zhuqin Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "12808528540878912397",
+    "name": "1709 Cafe' Bar",
+    "lat": 23.975651,
+    "lng": 121.611514,
+    "address": "970, Taiwan, Hualien County, Hualien City, Minzu Village, Fuxing St, 4號之1",
+    "category": "food",
+    "kind": "coffee"
+  },
+  {
+    "id": "11632365269604150055",
+    "name": "Hualien Railway Culture Park",
+    "lat": 23.974639,
+    "lng": 121.610536,
+    "address": "No. 71號, Zhongshan Rd, Minzu Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "nature"
+  },
+  {
+    "id": "15490952783537478442",
+    "name": "Pacific Park",
+    "lat": 23.977366,
+    "lng": 121.61785,
+    "address": "No. 138號, Haibin St, Minquan Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "nature"
+  },
   {
     "id": "6487667362851448472",
     "name": "福福鋼筆店",
