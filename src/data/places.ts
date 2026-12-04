@@ -19,10 +19,158 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-03T07:25:16.969Z"
+  "updatedAt": "2026-12-04T07:57:02.191Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "6487667362851448472",
+    "name": "福福鋼筆店",
+    "lat": 23.977144,
+    "lng": 121.609381,
+    "address": "No. 148號, Zhongshan Rd, Minsheng Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "6487667362851448472",
+    "name": "福福鋼筆店",
+    "lat": 23.977144,
+    "lng": 121.609381,
+    "address": "No. 148號, Zhongshan Rd, Minsheng Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "2276620194187296743",
+    "name": "Tzen's Mochi Bo'ai Store",
+    "lat": 23.975911,
+    "lng": 121.607182,
+    "address": "No. 101號, Zhonghua Rd, Zhuqin Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "7857466278563277473",
+    "name": "不時不食（店休日在IG)/no time no eat/restaurants/晚餐/美食/takeout/吃的/附近美食",
+    "lat": 23.972859,
+    "lng": 121.606547,
+    "address": "No. 22號, Ren'ai St, 花蓮市 Hualien City, Hualien County, Taiwan 970",
+    "category": "food"
+  },
+  {
+    "id": "6195993017351688192",
+    "name": "久藏味",
+    "lat": 23.977591,
+    "lng": 121.608781,
+    "address": "No. 211號, Zhongshan Rd, 花蓮市 Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "11429880651241680798",
+    "name": "夜遊 Night Cruising（營業時間變動與活動在IG)",
+    "lat": 23.973682,
+    "lng": 121.6063,
+    "address": "No. 185號, Chenggong St, Zhuyi Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "11689328070616070707",
+    "name": "感覺良好咖啡 Senses Coffee",
+    "lat": 23.975222,
+    "lng": 121.605864,
+    "address": "No. 220號, Shanghai St, Zhuxin Village, Hualien City, Hualien County, Taiwan 97043",
+    "category": "food",
+    "kind": "coffee"
+  },
+  {
+    "id": "14815165473047414616",
+    "name": "Radiocar",
+    "lat": 23.974682,
+    "lng": 121.606999,
+    "address": "No. 67號, Mingyi St, Zhuyi Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "16396302571402941720",
+    "name": "成康飲食店 Cheng Kang Noodle Bar",
+    "lat": 23.976356,
+    "lng": 121.602336,
+    "address": "970, Taiwan, Hualien County, Hualien City, Zhugong Village, 信義街99巷2號",
+    "category": "food",
+    "kind": "noodles"
+  },
+  {
+    "id": "9879545460223302655",
+    "name": "Hualien Cultural and Creative Industries Park",
+    "lat": 23.976244,
+    "lng": 121.604858,
+    "address": "No. 144號, Zhonghua Rd, Zhugong Village, Hualien City, Hualien County, Taiwan 970",
+    "category": "nature"
+  },
+  {
+    "id": "6560467906682252744",
+    "name": "Arsma Hotel",
+    "lat": 23.975127,
+    "lng": 121.608266,
+    "address": "No. 68號, Bo'ai St, Hualien City, Hualien County, Taiwan 970",
+    "category": "other"
+  },
+  {
+    "id": "247675200305488339",
+    "name": "055 Lobster Seafood",
+    "lat": 23.869702,
+    "lng": 121.599137,
+    "address": "974009, Taiwan, Hualien County, Shoufeng Township, Yanliao Village, 132號",
+    "category": "other"
+  },
+  {
+    "id": "4143064346841789219",
+    "name": "Baqi Rest Stop",
+    "lat": 23.731223,
+    "lng": 121.558618,
+    "address": "977, Taiwan, Hualien County, Fengbin Township, Jiqi Village, 台11線",
+    "category": "other"
+  },
+  {
+    "id": "2329718856803831056",
+    "name": "Baxiandong Archaeological Site",
+    "lat": 23.397247,
+    "lng": 121.476626,
+    "address": "962, Taiwan, Taitung County, Changbin Township, Sanjian Village, 三間村水母丁1-4號",
+    "category": "other"
+  },
+  {
+    "id": "15376255926547056135",
+    "name": "北方早點丨燒餅加料、鹹豆漿",
+    "lat": 23.334697,
+    "lng": 121.312629,
+    "address": "No. 239號, Datong Rd, Taichang Village, Yuli Township, Hualien County, Taiwan 981",
+    "category": "food"
+  },
+  {
+    "id": "6293944931979847292",
+    "name": "玉美軒羊羹",
+    "lat": 23.331987,
+    "lng": 121.31652,
+    "note": "Yuli Yokan (玉里羊羹)—dense, sweet red-bean jelly bars left over from the Japanese era that have been made in town for over 60 years",
+    "address": "No. 63, Guangfu Rd, Zhongcheng Village, Yuli Township, Hualien County, Taiwan 931",
+    "category": "other"
+  },
+  {
+    "id": "14225915573998602681",
+    "name": "小木屋玉里麵",
+    "lat": 23.334118,
+    "lng": 121.315027,
+    "address": "No. 37號, Minquan St, Guowu Village, Yuli Township, Hualien County, Taiwan 981",
+    "category": "food",
+    "kind": "noodles"
+  },
+  {
+    "id": "4576356853995943668",
+    "name": "East Coast National Scenic Area Observatory",
+    "lat": 23.262861,
+    "lng": 121.387438,
+    "address": "Ningpu Village, Changbin Township, Taitung County, Taiwan 962",
+    "category": "other"
+  },
   {
     "id": "12864544811265782389",
     "name": "Jinyuen Laundry Pavilion",
