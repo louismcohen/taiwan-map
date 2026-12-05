@@ -19,10 +19,63 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-05T07:49:00.992Z"
+  "updatedAt": "2026-12-05T20:30:44.475Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "16732549899630161868",
+    "name": "Ageless Café 舞齡咖啡館 條通店",
+    "lat": 25.050745,
+    "lng": 121.52358,
+    "note": "baggage storage",
+    "address": "No. 15號, Lane 105, Section 1, Zhongshan N Rd, Zhengde Village, Zhongshan District, Taipei City, Taiwan 104",
+    "category": "food",
+    "kind": "coffee"
+  },
+  {
+    "id": "12674092713609857646",
+    "name": "阿儒鹹酥雞",
+    "lat": 25.036961,
+    "lng": 121.497645,
+    "address": "108, Taiwan, Taipei City, Wanhua District, Wuzhou St, 夜市 前攤位",
+    "category": "other"
+  },
+  {
+    "id": "7741372280846402955",
+    "name": "Xiao Wu Beef Noodles",
+    "lat": 25.047629,
+    "lng": 121.508321,
+    "address": "No. 45-11, Luoyang St, Fuxing Village, Wanhua District, Taipei City, Taiwan 108",
+    "category": "food",
+    "kind": "noodles"
+  },
+  {
+    "id": "7741372280846402955",
+    "name": "Xiao Wu Beef Noodles",
+    "lat": 25.047629,
+    "lng": 121.508321,
+    "address": "No. 45-11, Luoyang St, Fuxing Village, Wanhua District, Taipei City, Taiwan 108",
+    "category": "food",
+    "kind": "noodles"
+  },
+  {
+    "id": "801730520165236355",
+    "name": "御真牛牛肉麵（ 西門町）",
+    "lat": 25.042834,
+    "lng": 121.506896,
+    "address": "No. 3號, Lane 27, Chengdu Rd, Ximen Village, Wanhua District, Taipei City, Taiwan 108",
+    "category": "food",
+    "kind": "noodles"
+  },
+  {
+    "id": "6143675892065923535",
+    "name": "Popcorn Chicken King Ximen",
+    "lat": 25.043379,
+    "lng": 121.508196,
+    "address": "No. 138號, Section 1, Zhonghua Rd, Wanshou Village, Wanhua District, Taipei City, Taiwan 108",
+    "category": "other"
+  },
   {
     "id": "17973963773522385295",
     "name": "花蓮租車花蓮租機車花蓮火車站租車滿溢租車",
@@ -121,14 +174,6 @@ export const SAVED_PLACES: SyncedPlace[] = [
     "lng": 121.61785,
     "address": "No. 138號, Haibin St, Minquan Village, Hualien City, Hualien County, Taiwan 970",
     "category": "nature"
-  },
-  {
-    "id": "6487667362851448472",
-    "name": "福福鋼筆店",
-    "lat": 23.977144,
-    "lng": 121.609381,
-    "address": "No. 148號, Zhongshan Rd, Minsheng Village, Hualien City, Hualien County, Taiwan 970",
-    "category": "other"
   },
   {
     "id": "6487667362851448472",
@@ -782,8 +827,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "15180576623416025289",
     "name": "老漿家OHsoymilk 台北林森店 - 24h不睡覺豆漿店",
-    "lat": 25.058389,
-    "lng": 121.525665,
+    "lat": 25.058385,
+    "lng": 121.525661,
     "category": "food"
   },
   {
@@ -1549,8 +1594,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "13027470952815082284",
     "name": "花蓮鼎峰機車出租",
-    "lat": 23.991059,
-    "lng": 121.602202,
+    "lat": 23.990922,
+    "lng": 121.602135,
     "note": "150cc+ scooters",
     "category": "stay",
     "kind": "scooter"
