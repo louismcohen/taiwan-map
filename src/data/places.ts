@@ -19,10 +19,52 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-04T20:52:19.738Z"
+  "updatedAt": "2026-12-05T07:49:00.992Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "17973963773522385295",
+    "name": "花蓮租車花蓮租機車花蓮火車站租車滿溢租車",
+    "lat": 23.993973,
+    "lng": 121.598836,
+    "note": "scooter return",
+    "category": "stay",
+    "kind": "scooter"
+  },
+  {
+    "id": "7248874286095477343",
+    "name": "Xiangde Temple",
+    "lat": 24.179444,
+    "lng": 121.496111,
+    "address": "972, Taiwan, Hualien County, Xiulin Township, Fushi Village, 天祥10號",
+    "category": "history"
+  },
+  {
+    "id": "13845140879128998265",
+    "name": "Tabido Trail",
+    "lat": 24.18099,
+    "lng": 121.493238,
+    "address": "972, Taiwan, Hualien County, Xiulin Township, 30",
+    "category": "nature",
+    "kind": "hiking"
+  },
+  {
+    "id": "10326915478999279386",
+    "name": "Tianxiang Recreation Area",
+    "lat": 24.182241,
+    "lng": 121.49441,
+    "address": "Fushi Village, Xiulin Township, Hualien County, Taiwan 972",
+    "category": "other"
+  },
+  {
+    "id": "7765491523230373203",
+    "name": "Ri Xing Type Foundry",
+    "lat": 25.052178,
+    "lng": 121.516381,
+    "address": "No. 13號, Lane 97, Taiyuan Rd, Jiantai Village, Datong District, Taipei City, Taiwan 103",
+    "category": "other"
+  },
   {
     "id": "9994285205700307316",
     "name": "ape' 阿配",
