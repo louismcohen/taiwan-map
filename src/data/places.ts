@@ -19,10 +19,19 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-05T20:30:44.475Z"
+  "updatedAt": "2026-12-06T07:37:02.679Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
+  {
+    "id": "4824089957187277743",
+    "name": "Di Yi Beef Noodle Restaurant",
+    "lat": 25.039201,
+    "lng": 121.554915,
+    "address": "No. 162號, Yanji St, Checeng Village, Da’an District, Taipei City, Taiwan 106",
+    "category": "food",
+    "kind": "noodles"
+  },
   {
     "id": "16732549899630161868",
     "name": "Ageless Café 舞齡咖啡館 條通店",
