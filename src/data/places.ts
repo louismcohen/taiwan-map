@@ -19,7 +19,7 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-06T07:37:02.679Z"
+  "updatedAt": "2026-12-08T02:02:01.488Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
@@ -49,15 +49,6 @@ export const SAVED_PLACES: SyncedPlace[] = [
     "lng": 121.497645,
     "address": "108, Taiwan, Taipei City, Wanhua District, Wuzhou St, 夜市 前攤位",
     "category": "other"
-  },
-  {
-    "id": "7741372280846402955",
-    "name": "Xiao Wu Beef Noodles",
-    "lat": 25.047629,
-    "lng": 121.508321,
-    "address": "No. 45-11, Luoyang St, Fuxing Village, Wanhua District, Taipei City, Taiwan 108",
-    "category": "food",
-    "kind": "noodles"
   },
   {
     "id": "7741372280846402955",
