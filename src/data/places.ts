@@ -19,7 +19,7 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-08T02:02:01.488Z"
+  "updatedAt": "2026-12-11T15:09:04.684Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
@@ -35,8 +35,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "16732549899630161868",
     "name": "Ageless Café 舞齡咖啡館 條通店",
-    "lat": 25.050745,
-    "lng": 121.52358,
+    "lat": 25.050751,
+    "lng": 121.523582,
     "note": "baggage storage",
     "address": "No. 15號, Lane 105, Section 1, Zhongshan N Rd, Zhengde Village, Zhongshan District, Taipei City, Taiwan 104",
     "category": "food",
