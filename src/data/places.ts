@@ -19,7 +19,7 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-11T15:09:04.684Z"
+  "updatedAt": "2026-12-19T21:20:24.298Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
@@ -1305,8 +1305,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "8530353865822784308",
     "name": "陳記腸蚵麵線西門町店",
-    "lat": 25.046012,
-    "lng": 121.50613,
+    "lat": 25.045929,
+    "lng": 121.506055,
     "note": "Order #2: intestine + oyster vermicelli combo. Open 9am to midnight",
     "category": "food",
     "kind": "noodles"
