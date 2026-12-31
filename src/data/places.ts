@@ -19,7 +19,7 @@ export const SAVED_LIST = {
   "id": "9mpCSKUqxsBtG5zVjJuFAA",
   "name": "Taiwan 2026",
   "owner": "Louis Cohen",
-  "updatedAt": "2026-12-19T21:20:24.298Z"
+  "updatedAt": "2026-12-31T19:51:58.889Z"
 };
 
 export const SAVED_PLACES: SyncedPlace[] = [
@@ -719,8 +719,8 @@ export const SAVED_PLACES: SyncedPlace[] = [
   {
     "id": "7472512240962236942",
     "name": "Rare Pleasure Record Bar",
-    "lat": 25.049812,
-    "lng": 121.526796,
+    "lat": 25.049847,
+    "lng": 121.526806,
     "address": "104, Taiwan, Taipei City, Zhongshan District, Zhengyi Village, Lane 107, Linsen N Rd, 54號B1",
     "category": "other"
   },
